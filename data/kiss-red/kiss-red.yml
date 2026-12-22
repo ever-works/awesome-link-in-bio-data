@@ -1,0 +1,11 @@
+name: "kiss.red"
+description: "Free link-in-bio page for gamers and Discord users, with a built-in music player, live Discord status and the track playing on Spotify. No ads and no tracking cookies."
+source_url: "https://kiss.red/"
+category: "Link In Bio SaaS"
+tags:
+  - "free"
+  - "music"
+  - "social-media"
+icon_url: "https://icons.duckduckgo.com/ip3/kiss.red.ico"
+markdown: "## Overview\n\nkiss.red gives each user one page at kiss.red/name for social links, an uploaded music track, live Discord status and Spotify activity. Pages can be styled with fonts, card layouts, bio animations and cursor effects, and links can be brought over from another bio page. Sign-in is with Google, Discord or an email code.\n\n## Pricing\n\nFree. Some extra fonts, avatar frames and card effects are perks for people who boost its Discord server.\n\n## Links\n\n- Website: <https://kiss.red/>\n- Features: <https://kiss.red/features>\n"
+updated_at: "2026-12-22 11:49"
