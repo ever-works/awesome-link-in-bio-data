@@ -1,7 +1,7 @@
 name: "AI BIO"
 description: "AI BIO is a free personal or business profile that combines a link in bio, personal website and professional profile on one page. Profiles are built by chatting with ChatGPT, Claude, Gemini or Perplexity, and each is also published as Markdown, JSON and llms.txt. Free plan; Plus is $5 a month."
 source_url: "https://aibio.site/"
-category: "Link-in-Bio SaaS"
+category: "Link In Bio SaaS"
 tags:
   - "freemium"
   - "free-plan"
